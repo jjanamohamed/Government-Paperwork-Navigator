@@ -1,8 +1,14 @@
-##bWatch Demo Run (PASTE_DEMO_LINK_HERE)
+## Watch Demo Run 
 
-## View Presentation [click to view presentation](PASTE_PRESENTATION_LINK_HERE)
+[click to view demo run](PASTE_DEMO_LINK_HERE)
 
-## View Report [click to view report](https://drive.google.com/file/d/1qYxfR1PdNCKXexN1Bvi37Rf4t5pWaCIV/view?usp=sharing)
+## View Presentation 
+
+[click to view presentation](PASTE_PRESENTATION_LINK_HERE)
+
+## View Report 
+
+[click to view report](https://drive.google.com/file/d/1qYxfR1PdNCKXexN1Bvi37Rf4t5pWaCIV/view?usp=sharing)
 
 # Egyptian Government Paperwork & Procedures Navigator
 
