@@ -1,3 +1,7 @@
+Watch Demo Run (PASTE_DEMO_LINK_HERE)
+View Presentation (PASTE_PRESENTATION_LINK_HERE)
+View Report ([click to view report](https://drive.google.com/file/d/1qYxfR1PdNCKXexN1Bvi37Rf4t5pWaCIV/view?usp=sharing))
+
 # Egyptian Government Paperwork & Procedures Navigator
 
 A production-instrumented, **five-agent Agentic AI system** for navigating small-business establishment procedures in Egypt (**Sole Proprietorship**, **One-Person Company (OPC)**, and **Limited Liability Company (LLC)**) across **GAFI**, **ITDA**, **ETA** (including Law No. 6 of 2025 & VAT Law 67/2016), **MSMEDA** (Law 152/2020), **Public Shops Law 154/2019**, **Chamber of Commerce**, **NOSI** (Law 148/2019), **Real Estate Publicity (`الشهر العقاري`)**, and **Digital Egypt**.
